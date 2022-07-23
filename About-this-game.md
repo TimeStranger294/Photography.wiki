@@ -9,3 +9,5 @@ Take as many pictures of the assigned animals as you can before the time runs ou
 
 ## Story of the game
 After years of photo assignments, you finally land the opportunity of a lifetime, a wildlife photo safari for a highly acclaimed documentary series. They heard that you are the best person for the job, but first, you have to prove yourself. Get through the 15 assignments to prove that you have what it takes. Good luck!
+![Flying_Bird](https://user-images.githubusercontent.com/109563518/180590181-2a90119a-0af6-4bce-8b5b-70724f51205e.png)
+
