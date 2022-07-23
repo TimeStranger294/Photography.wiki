@@ -7,7 +7,7 @@ Take as many pictures of the assigned animals as you can before the time runs ou
 * Move the cursor to the animal and then hit the C key to take a picture
 * Each assignment tends to get a bit harder than the last
 
-### Why did we want to make this game?
+### Why did we make this game?
 * We wanted it to have nostalgic feel like looking through photos with a 3DS - low res nostalgia
 * We are new to game design and wanted to challenge ourselves
 
